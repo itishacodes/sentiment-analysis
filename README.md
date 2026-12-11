@@ -106,7 +106,7 @@ Datasets Library
 
 Clone this repository:
 
-git clone https://github.com/imran-sony/sentiment-analysis-imdb.git  
-cd sentiment-analysis-imdb  
+git clone https://github.com/itishacodes/sentiment-analysis.git  
+cd sentiment-analysis 
 
 or open IMDB.ipynb
